@@ -1,0 +1,8 @@
+{
+  "uuid": "faceid-squircle@hadi.local",
+  "name": "Face ID Squircle Overlay",
+  "description": "Shows Howdy's Classic Glass Squircle Face ID animation on the GNOME lock screen and login screen.",
+  "shell-version": ["47"],
+  "session-modes": ["user", "unlock-dialog", "gdm"],
+  "version": 1
+}

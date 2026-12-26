@@ -1,0 +1,4 @@
+# Keep the Synaptics 06cb:00f0 fingerprint reader out of USB autosuspend.
+# libfprint 1.94.8 on this sensor can otherwise hit "endpoint stalled
+# or request not supported" after the device resumes from runtime suspend.
+ACTION=="add|change", SUBSYSTEM=="usb", ATTR{idVendor}=="06cb", ATTR{idProduct}=="00f0", TEST=="power/control", ATTR{power/control}="on"
